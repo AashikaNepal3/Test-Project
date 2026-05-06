@@ -1,0 +1,19 @@
+<!DOCTYPE college [
+<!ELEMENT college (department)>
+<!ELEMENT department (csit, bca, bim, studentno, address)>
+<!ELEMENT csit (#PCDATA)>
+<!ELEMENT bca (#PCDATA)>
+<!ELEMENT bim (#PCDATA)>
+<!ELEMENT studentno (#PCDATA)>
+<!ELEMENT address (#PCDATA)>
+]>
+
+<college>
+<department>
+<csit>50 subjects</csit>
+<bca>50 subjects</bca>
+<bim>50 subjects</bim>
+<studentno>400</studentno>
+<address>Bagmati</address>
+</department>
+</college>

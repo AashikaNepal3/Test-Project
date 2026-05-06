@@ -1,0 +1,16 @@
+<employees>
+<employee>
+<name>Nitesh</name>
+<salary>$10000</salary>
+<age>21</age>
+<address>Kathmandu</address>
+<phone>9876xxxxxx</phone>
+</employee>
+<employee>
+<name>Sita</name>
+<salary>$5000</salary>
+<age>22</age>
+<address>Kathmandu</address>
+<phone>98763xxxxx</phone>
+</employee>
+</employees>

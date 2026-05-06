@@ -1,0 +1,15 @@
+p {
+    display: block;
+    margin-top: 100px;
+    margin-left: 80px;
+}
+#div1
+{
+    padding-left: 30px;
+    padding-right: 25px;
+    background-color: blue;
+    color: red;
+    font-family: Verdana;
+}
+
+
